@@ -17,9 +17,8 @@ def test_add_single_good(fridge):
 
 def test_add_second_batch_same_goods(fridge):
     """Test adding a second batch of the same product with different expiration date."""
-    # First add
+  
     fridge.add('Яйца', Decimal('10'), '2023-9-30')
-    # Second add
     fridge.add('Яйца', Decimal('3'), '2023-10-15')
 
     assert fridge.goods == {

@@ -14,5 +14,4 @@ def test_add_by_note(fridge):
             {'amount': Decimal('4'), 'expiration_date': date(2023, 7, 15)}
         ]
     }
-     
-
+    
